@@ -1,0 +1,14 @@
+Welcome to the get-socks-change-file wiki!
+
+# Step A
+```mermaid
+stateDiagram
+    state "tokio,future,yaml,reqwest" as adddep
+    [*] --> Create
+    Create--> adddep
+    adddep --> main_code
+    adddep --> test_code
+    main_code --> github_action
+    test_code --> github_action
+    github_action--> [*]
+```
