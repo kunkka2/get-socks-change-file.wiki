@@ -1,8 +1,9 @@
 Welcome to the get-socks-change-file wiki!
 
 # First thing First
-- [ ] test socks proxy work fun
-> not native support
+- [ ] ~~test socks proxy work fun~~
+    - not native support
+    - compile from source which writen in go. make env ALL_PROXY  schema 'socks5' works fun.
 ## Step A
 ```mermaid
 stateDiagram
