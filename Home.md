@@ -1,6 +1,8 @@
 Welcome to the get-socks-change-file wiki!
 
-# Step A
+# First thing First
+- [ ] test socks proxy work fun
+## Step A
 ```mermaid
 stateDiagram
     state "tokio,future,yaml,reqwest" as adddep
