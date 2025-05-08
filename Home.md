@@ -2,6 +2,7 @@ Welcome to the get-socks-change-file wiki!
 
 # First thing First
 - [ ] test socks proxy work fun
+> not native support
 ## Step A
 ```mermaid
 stateDiagram
