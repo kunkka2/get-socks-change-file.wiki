@@ -4,6 +4,9 @@ Welcome to the get-socks-change-file wiki!
 - [ ] ~~test socks proxy work fun~~
     - not native support
     - compile from source which writen in go. make env ALL_PROXY  schema 'socks5' works fun.
+        - [x] compile ok
+        - [x] config PassSocks ok
+        - [x] restart connect ok
 ## Step A
 ```mermaid
 stateDiagram
