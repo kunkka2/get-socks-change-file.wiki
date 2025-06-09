@@ -31,3 +31,16 @@
 # Method main
 - main
 - async fn main_task
+- async fn get_socks_list(oneproxy: ProxySource) -> String
+
+```mermaid
+---
+title: main task
+---
+flowchart 
+    id1[Read config.yaml]
+    id2[loop config.proxy_sources]
+    id3[get socks list]
+    id4[filter out socks list]
+    id1 --> id2 --> id3 --> id4
+```
