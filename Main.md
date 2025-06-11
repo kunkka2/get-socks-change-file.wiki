@@ -32,6 +32,7 @@
 - main
 - async fn main_task
 - async fn get_socks_list(oneproxy: ProxySource) -> String
+- async fn req_check_speed(ipport: &str, config: &Config) -> Result<(), reqwest::Error>
 
 ```mermaid
 ---
@@ -42,5 +43,8 @@ flowchart
     id2[loop config.proxy_sources]
     id3[get socks list]
     id4[filter out socks list]
-    id1 --> id2 --> id3 --> id4
+    id5[req check sped]
+    id6[find min time use]
+    id7[ modify target file ]
+    id1 --> id2 --> id3 --> id4 --> id5 --> id6 --> id7
 ```
